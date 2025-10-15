@@ -1,6 +1,6 @@
-<<<<<<< HEAD
-
-console.log("This is Feature 2 version");
-=======
+HEAD
 console.log("This is Feature 1 version");
->>>>>>> feature1
+console.log("This is Feature 2 version");
+ feature2
+
+ 
